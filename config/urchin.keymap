@@ -148,19 +148,19 @@
 
         num_layer {
             bindings = <
-&kp BSLH  &kp LBKT  &kp LBRC  &kp LPAR   &kp SQT    &kp GRAVE  &kp RPAR  &kp RBRC   &kp RBKT   &kp EQUAL
-&kp N1    &kp N2    &kp N3    &kp N4     &kp N5     &kp N6     &kp N7    &kp N8     &kp N9     &kp N0
-&kp EXCL  &kp AT    &kp HASH  &kp DLLR   &kp PRCNT  &kp CARET  &kp AMPS  &kp ASTRK  &kp MINUS  &kp UNDER
-                              &kp LSHFT  &kp LALT   &trans     &none
+&kp BSLH  &kp LBKT  &kp LBRC  &kp LPAR       &kp SQT       &kp GRAVE  &kp RPAR  &kp RBRC   &kp RBKT   &kp EQUAL
+&kp N1    &kp N2    &kp N3    &kp N4         &kp N5        &kp N6     &kp N7    &kp N8     &kp N9     &kp N0
+&kp EXCL  &kp AT    &kp HASH  &kp DLLR       &kp PRCNT     &kp CARET  &kp AMPS  &kp ASTRK  &kp MINUS  &kp UNDER
+                              &kp BACKSPACE  &kp LS(LALT)  &trans     &none
             >;
         };
 
         fun_layer {
             bindings = <
-&kp F21  &kp F22  &kp F23  &kp F24  &none    &none      &none     &none    &none    &none
-&kp F1   &kp F2   &kp F3   &kp F4   &kp F5   &kp F6     &kp F7    &kp F8   &kp F9   &kp F10
-&kp F11  &kp F12  &kp F13  &kp F14  &kp F15  &kp F16    &kp F17   &kp F18  &kp F19  &kp F20
-                           &none    &trans   &kp LCTRL  &kp LALT
+&kp F21  &kp F22  &kp F23  &kp F24  &none    &none      &none         &none    &none    &none
+&kp F1   &kp F2   &kp F3   &kp F4   &kp F5   &kp F6     &kp F7        &kp F8   &kp F9   &kp F10
+&kp F11  &kp F12  &kp F13  &kp F14  &kp F15  &kp F16    &kp F17       &kp F18  &kp F19  &kp F20
+                           &none    &trans   &kp LCTRL  &kp LS(LALT)
             >;
         };
 
